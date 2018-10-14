@@ -4,4 +4,4 @@
 * Backend: mvn spring-boot:run
 * Frontend: index.html
 
-**Banco**: H2DB
+**Banco**: H2
